@@ -1,4 +1,7 @@
 # MoneyLover Expense Analytics Terminal
+<a href="[https://your-link.com](https://stackblitz.com/edit/moneylover-terminal)">
+  <img src="https://img.shields.io/badge/Open%20Project-Click%20Here-blue?style=for-the-badge" alt="Open Project">
+</a>
 
 A privacy-first, browser-only financial analytics terminal built with React, TypeScript, Tailwind CSS, and SheetJS (`xlsx`) for cleaning, categorizing, visualizing, and exporting multi-year **MoneyLover** Excel (`.xlsx` / `.xls`) and `.csv` workbooks.
 
