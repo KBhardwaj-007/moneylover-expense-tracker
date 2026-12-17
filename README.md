@@ -1,5 +1,5 @@
 # MoneyLover Expense Analytics Terminal
-<a href="[https://your-link.com](https://stackblitz.com/edit/moneylover-terminal)">
+<a href="https://stackblitz.com/edit/moneylover-terminal">
   <img src="https://img.shields.io/badge/Open%20Project-Click%20Here-blue?style=for-the-badge" alt="Open Project">
 </a>
 
