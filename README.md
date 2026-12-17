@@ -6,7 +6,6 @@
 A privacy-first, browser-only financial analytics terminal built with React, TypeScript, Tailwind CSS, and SheetJS (`xlsx`) for cleaning, categorizing, visualizing, and exporting multi-year **MoneyLover** Excel (`.xlsx` / `.xls`) and `.csv` workbooks.
 
 All parsing, normalization, rule evaluation, and workbook exports run **100% locally in your browser**—no backend server, API keys, or external data uploads are required.
-
 ---
 
 ## Key Features
