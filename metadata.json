@@ -1,0 +1,6 @@
+{
+  "name": "MoneyLover Expense Analytics Terminal",
+  "description": "Interactive browser-only financial analytics terminal for cleaning, categorizing, and exporting MoneyLover personal expense Excel workbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
